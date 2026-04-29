@@ -1,0 +1,20 @@
+# 爬取输出数据
+output/
+
+# 浏览器会话缓存
+browser_session/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
